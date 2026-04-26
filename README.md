@@ -1,6 +1,6 @@
 # Hey, I'm Pratik 👋
 
-**AI/ML Engineer · Data Scientist · Full-Stack Developer**
+**AI/ML Engineer · Data Analyst · Full-Stack Developer**
 
 Developer from India with a passion for building intelligent systems. I turn data into decisions and ideas into AI-powered products.
 
@@ -63,4 +63,4 @@ Developer from India with a passion for building intelligent systems. I turn dat
 
 ---
 
-💼 **Open to opportunities** — AI/ML roles, Data Science, Full-Stack Development
+💼 **Open to opportunities** — AI/ML roles, Data Analyst, Full-Stack Development
