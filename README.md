@@ -1,54 +1,66 @@
-<h1 align="center">Hi 👋, I'm Pratik Khotekar</h1>
-<h3 align="center">AI/ML Engineer & Full-Stack Developer from India</h3>
+# Hey, I'm Pratik 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=AI+%2F+ML+Engineer;Full-Stack+Developer;Data+Science+Enthusiast;Building+Smart+Solutions" alt="Typing SVG" />
-</p>
+**AI/ML Engineer · Data Scientist · Full-Stack Developer**
 
----
+Developer from India with a passion for building intelligent systems. I turn data into decisions and ideas into AI-powered products.
 
-### 🚀 About Me
-- 🔭 Currently working on **DOCMIND_AI** and **TaskMaster_AI**
-- 🌱 Learning **LLMs, RAG pipelines, and advanced ML**
-- 💬 Ask me about **Python, Machine Learning, Data Analysis**
-- 📫 Reach me at **pratikkhotekar2024@gmail.com**
+[Portfolio](https://github.com/pratik111111) · [Email](mailto:pratikkhotekar2024@gmail.com)
 
 ---
 
-### 🛠️ Tech Stack
+## 🚀 What I Build
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+- **AI Document Intelligence** → Parsing, Q&A, and LLM integrations
+- **Medical AI Models** → Clinical Q&A and decision support systems  
+- **Data Analysis Boards** → Student performance, supply chain optimization
+- **AI Productivity Tools** → Smart task management with agentic workflows
 
 ---
 
-### 📊 GitHub Stats
+## 🏆 Key Projects
 
-<p align="center">
+| Project | What it does | Stars |
+|--------|-------------|-------|
+| [DOCMIND_AI](https://github.com/pratik111111/DOCMIND_AI) | AI-powered document intelligence platform | ⭐ |
+| [Medical_Model_Q-A](https://github.com/pratik111111/Medical_Model_Q-A) | Medical domain Q&A using ML | |
+| [Student_Performance_Analysis_Board](https://github.com/pratik111111/Student_Performance_Analysis_Board) | Interactive student analytics dashboard | |
+| [Supply_Chain_Analysis](https://github.com/pratik111111/Supply_Chain_Analysis) | End-to-end supply chain optimization | |
+| [TaskMaster_AI](https://github.com/pratik111111/TaskMaster_AI) | AI-powered task management assistant | |
+
+---
+
+## 🛠 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-191919?style=flat&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=pratik111111&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratik111111&layout=compact&theme=tokyonight&hide_border=true" width="38%" />
 </p>
 
-<p align="center">
+<p align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=pratik111111&theme=tokyonight&hide_border=true" width="55%" />
 </p>
 
 ---
 
-### 🏆 Featured Projects
+## 📫 Let's Connect
 
-| Project | Description | Tech |
-|--------|-------------|------|
-| [DOCMIND_AI](https://github.com/pratik111111/DOCMIND_AI) | AI document intelligence platform | HTML, JS, AI |
-| [Medical_Model_Q-A](https://github.com/pratik111111/Medical_Model_Q-A) | Medical Q&A model | Python, Jupyter |
-| [TaskMaster_AI](https://github.com/pratik111111/TaskMaster_AI) | AI task management assistant | HTML, JS |
-| [Supply_Chain_Analysis](https://github.com/pratik111111/Supply_Chain_Analysis) | Supply chain optimization | Python, Jupyter |
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pratikkhotekar2024@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pratik111111)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pratikkhotekar)
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pratik111111&label=Profile+Views&color=58a6ff&style=flat" />
-</p>
+💼 **Open to opportunities** — AI/ML roles, Data Science, Full-Stack Development
